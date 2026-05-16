@@ -1,0 +1,328 @@
+CSS
+.nav {
+    display: flex;
+    background-color: rgb(4, 124, 20);
+    font-style: italic;
+    font-size: 5px;
+    min-height: 200px;
+    color: white;
+
+}
+.nav ul{
+    list-style: none;
+    display: flex;
+    text-align: center;
+    justify-content: right;
+    gap: 30px;
+    font-size: larger;
+    margin-right: 20px;
+    
+    
+    
+}
+.nav h2{
+    padding-left: 40px;
+    margin-top: 10px;
+}
+.footer{
+    background-color: rgb(59, 41, 41);
+    align-items: center;
+    min-height: 200px;
+    color: white;
+    justify-items: center;
+    font-size: x-large;
+    text-align: center;
+    margin-bottom: 10px;
+    
+}
+.footer ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    color: whitesmoke;
+    text-align: center;
+    justify-content: center;
+}
+.welcome{
+    text-align: center;
+    background-color: azure;
+    width: 80%;
+    height: 200px;
+    font-size: larger;
+    margin-left: 10%;
+    font-size: x-large;
+    background-image: url(lhgcc.jpg);
+    color: white;
+}
+.tee{
+    height: 25px;
+    width: 40%;
+    margin-left: 30%;
+    border-radius: 1rem;
+    background-color: white;
+    font-size: large;
+
+}
+.par{
+    text-align: center;
+    background-color: whitesmoke;
+    width: 40%;
+    margin-left: 30%;
+    height: 250px;
+    font-size: xx-large;
+    margin-top: 5px;
+}
+.over{
+    display: flex;
+    gap: 2.5%;
+    width: 100%;
+    font-size: x-large;
+    text-align: center;
+}
+.under1{
+    margin-left: 2.5%;
+    width: 30%;
+    border: 1px white solid;
+}
+.under2{
+    border: 1px white solid;
+    width: 30%;    
+}
+.under3{
+  border: 1px white solid;  
+  width: 30%;
+}
+.under{
+    background-color: rgb(13, 161, 13);
+    text-align: center;
+}
+.under h3{
+    font-size: xx-large;
+}
+.all{
+    display: flex;
+    gap: 25%;
+    font-size: larger;
+
+}
+.all img{
+    width: 100px;
+    height: 100px;
+    padding-left: 100px;
+    margin-bottom: 15px;
+}
+
+.sponsors{
+    background-color: white;
+    align-items: center;
+    text-align: center;
+}
+.whole{
+    background-color: #2E7D32;
+}
+.table1 table{ 
+    width: 80%;
+    margin-left: 10%;
+    margin-top: 10px;
+    text-align: center;
+    margin-bottom: 10px;
+
+
+}
+.table1 table, td{
+    border-bottom: 1px black solid;
+    border-left: 1.5px black;
+}
+.table1 table, th{
+    border-top: 1px black solid;
+    background-color: #d8ddd8;
+    border-left: 1.5px black;
+}
+.table1{
+    text-align: center;
+    background-color: #2E7D32;
+    
+}
+.green{
+    background-color: #000806;
+    text-align: center;
+    color: white;
+    font-size: x-large;
+    align-items: center;
+    height: 200px;
+}
+.green table, th{
+    border: 1px solid white;
+    border-left: #d8ddd8;
+}
+.green table{
+    text-align: center;
+    width: 70%;
+    margin-left: 15%;
+    height: 100px;
+    background-color: white;
+    color: black;
+}
+.no3{
+    text-align: center;
+    color: rgb(8, 1, 1);
+}
+.no3 img{
+    width: 40%;
+    min-height: 250px;
+}
+.minus{
+    background-color: #E6D7B9;
+}
+.abt{
+    background-image: url(cathy.jpg ) ;
+    width: 40%;
+    margin-left: 30%;
+    text-align: center;
+    font-size: xx-large;
+    height: 400px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: greenyellow;
+    
+}
+.current{
+    align-items: center;
+    text-align: center;
+    font-size: x-large;
+    width: 80%;
+    margin-left: 10%;
+    background-color: #9fd8a2;
+}
+.current img{
+    width: 100%;
+    height: 300px;
+}
+
+.hist{
+    align-items: center;
+    text-align: center;
+    font-size: x-large;
+    width: 80%;
+    margin-left: 10%;
+    background-color: #9fd8a2;    
+}
+.hist img{
+    width: 100%;
+    height: 300px;
+}
+.images{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-left: 25%;
+    gap: 50px;
+
+}
+.images img{
+    width: 80%;
+    height: 150px;
+}
+.alt{
+    text-align: center;
+    background-color: white;
+    width: 70%;
+    margin-left: 15%;
+    
+}
+.alt h2{
+    font-size: x-large;
+}
+.fair{
+    background-color: whitesmoke;
+}
+.cnt{
+    background-image: url(ball.jpg) ;
+    width: 52%;
+    margin-left: 24%;
+    height: 250px;
+    font-size: xx-large;
+    text-align: center;
+    
+    
+}
+.help{
+    width: 80%;
+    margin-left: 10%;
+    font-size: xx-large;
+    text-align: center;
+    background-color: #000806;
+    color: white;
+    border-radius: 2rem;
+    height: 300px;
+}
+.from{
+    width: 50%;
+    font-size: x-large;
+    align-items: center;
+    text-align: center;
+    border: #000806ec;
+    margin-top: 15px;
+    background-color: white;
+   height: 800px;
+}
+.from form{
+    width: 100%;
+}
+.from form, input{
+    width: 70%;
+    justify-content: center;
+    height: 40px;
+    
+}
+.from form, textarea{
+    width: 70%;
+    height: 100px;
+}
+.from form, button{
+    
+    color: #0c0c0cf6;
+    width: 100px;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+.container{
+    background-color: #9df891ec;
+}
+@keyframes slideIn {
+  from { margin-left: 100%; width: 300%; }
+  to { margin-left: 0%; width: 100%; }
+}
+.welcome {
+  animation-name: slideIn;
+  animation-duration: 5s;
+}
+.nature{
+    margin-top: 30px;
+    margin-left: 10%;
+   background-color: white;
+    text-align: center;
+    border: 2px black solid;
+    width: 80%;
+}
+.get{
+    margin-top: 20px;
+    justify-content: center;
+    margin-left: 15%;
+}
+.get img{
+    width: 20%;
+    height: 170px;
+}
+.time{
+    background-color: #2E7D32;
+}
+.enter{
+    align-items: center;
+    justify-items: center;
+    margin-left: 30%;
+    background-color: #2E7D32;
+    margin-right: 20%;
+    margin-top: 100px;
+}
